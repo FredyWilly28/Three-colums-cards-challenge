@@ -1,0 +1,111 @@
+/* This code is to import the font family montserrat-medium to use it in our project */
+@font-face{
+    font-family: 'Montserrat-Medium';
+    src: 
+       local('Montserrat-Medium'),
+       url('assets/Montserrat/static/Montserrat-Medium.ttf') format('truetype');
+}
+/* This code is to import the font family montserrat-light to use it in our project */
+@font-face{
+    font-family: 'Montserrat-Light';
+    src:  
+       local('Montserrat-Light')
+       url('assets/Montserrat/static/Montserrat-Light.ttf') format('truetype');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* This font-family is global to the project */
+body{
+    font-family: 'Montserrat-Medium', sans-serif;
+    background: lightskyblue;
+}
+
+.main{
+    max-width: 900px;/*Maximum width in the desktop screen*/
+    margin: 7rem auto; /*Center the main-container on the page*/
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(3,1fr); /*Create three colums with equal size*/
+
+}
+
+.card{
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 2rem; /*Space beetween the row in flex-direction column*/
+}
+
+.card .learn-more button{
+    background-color: transparent;
+    color: #fff;
+    border-radius: 100px;
+    padding: 0.5rem 1.5rem;
+    border: 2px solid #fff;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.card .learn-more .sedans:hover{
+    background-color: white ;
+    color: rgb(238, 125, 20);
+}
+
+.card .learn-more .suvs:hover{
+   background-color: white;
+   color: rgb(6, 104, 99);
+}
+
+.card .learn-more .luxury:hover{
+   background-color: white;
+   color: rgb(9, 70, 70);
+}
+
+
+.description h3{
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.description p{
+    margin-bottom: 1rem;
+    color: rgba(248, 248, 255, 0.747);
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.card-one{
+    background-color: rgb(238, 125, 20);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.card-two{
+    background-color: rgb(6, 104, 99);
+}
+
+.card-three{
+    background-color: rgb(9, 70, 70);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+/* This styles is applied when we are in the 650px screen */
+@media (max-width:650px){
+    .main{
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin-top: 1rem auto;
+        padding: 2rem;
+    }
+    .card-one, .card-three{
+       border-radius: 0;/*This property is to remove border-radius*/
+    }
+}
